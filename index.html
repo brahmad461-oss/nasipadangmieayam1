@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resto Padang & Mie Ayam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <h1 class="logo">Ja-Minang dan Mie Ayam</h1>
+    <nav>
+        <a href="#padang">Nasi Padang</a>
+        <a href="#mie">Mie Ayam</a>
+        <a href="#minum">Minuman</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Menu Lezat • Harga Bersahabat</h2>
+</section>
+
+<!-- MENU SECTION -->
+<div class="container">
+
+    <!-- NASI PADANG -->
+    <h2 class="section-title" id="padang">🍛 Nasi Padang</h2>
+    <div class="menu-grid">
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSq8ipTiIBcLBsvkn-dfFsjdRyWeQFt2RLiw&s" alt="">
+            <h3>Nasi Rendang</h3>
+            <p>Rendang asli Padang</p>
+            <span class="price">Rp 25.000</span>
+            <button class="add-btn" onclick="addToCart('Nasi Rendang', 25000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://parto.id/asset/foto_produk/7090286_6389b2e4-173c-4adf-bfc1-4c723f4840ca2.jpg" alt="">
+            <h3>Nasi Ayam Gulai</h3>
+            <p>Ayam gulai kuah kental</p>
+            <span class="price">Rp 22.000</span>
+            <button class="add-btn" onclick="addToCart('Nasi Ayam Gulai', 22000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://www.dapurkintamani.com/wp-content/uploads/2021/12/dendeng-balado.webp" alt="">
+            <h3>Nasi Dendeng Balado</h3>
+            <p>Pedas nikmat</p>
+            <span class="price">Rp 26.000</span>
+            <button class="add-btn" onclick="addToCart('Nasi Dendeng Balado', 26000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://asset.kompas.com/crops/N8WTCiVClutwEkjIgCykYbt1e2Q=/142x72:863x553/1200x800/data/photo/2022/09/27/633297e88244b.jpg" alt="">
+            <h3>Nasi Ayam Bakar</h3>
+            <p>Ayam bakar manis gurih</p>
+            <span class="price">Rp 24.000</span>
+            <button class="add-btn" onclick="addToCart('Nasi Ayam Bakar', 24000)">Tambah</button>
+        </div>
+
+    </div>
+
+    <!-- MIE AYAM -->
+    <h2 class="section-title" id="mie">🍜 Mie Ayam</h2>
+    <div class="menu-grid">
+
+        <div class="card">
+            <img src="https://nibble-images.b-cdn.net/nibble/original_images/asal_usul_mie_ayam_01_0ace759bee.jpg" alt="">
+            <h3>Mie Ayam Original</h3>
+            <p>Gurih & lembut</p>
+            <span class="price">Rp 15.000</span>
+            <button class="add-btn" onclick="addToCart('Mie Ayam Original', 15000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i0.wp.com/i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/35eb709d-08e7-4902-80c2-cd2635e05b35_Go-Biz_20211205_223923.jpeg" alt="">
+            <h3>Mie Ayam Bakso</h3>
+            <p>Dengan bakso sapi</p>
+            <span class="price">Rp 18.000</span>
+            <button class="add-btn" onclick="addToCart('Mie Ayam Bakso', 18000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://cdn.yummy.co.id/content-images/images/20231018/07ca3fb139dd024561f063eb1c43a7d7.jpg?x-oss-process=image/format,webp" alt="">
+            <h3>Mie Ayam Pangsit</h3>
+            <p>Pangsit renyah</p>
+            <span class="price">Rp 19.000</span>
+            <button class="add-btn" onclick="addToCart('Mie Ayam Pangsit', 19000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.ytimg.com/vi/QiZt1ALYVEQ/maxresdefault.jpg" alt="">
+            <h3>Mie Ayam Special</h3>
+            <p>Lengkap topping</p>
+            <span class="price">Rp 22.000</span>
+            <button class="add-btn" onclick="addToCart('Mie Ayam Special', 22000)">Tambah</button>
+        </div>
+
+    </div>
+
+    <!-- MINUMAN -->
+    <h2 class="section-title" id="minum">🥤 Minuman</h2>
+    <div class="menu-grid">
+
+        <div class="card">
+            <img src="https://awsimages.detik.net.id/community/media/visual/2020/05/14/0af32d8b-36b7-4555-8e79-4fd54c98f795.jpeg?w=600&q=90" alt="">
+            <h3>Es Teh Manis</h3>
+            <p>Segar dingin</p>
+            <span class="price">Rp 5.000</span>
+            <button class="add-btn" onclick="addToCart('Es Teh Manis', 5000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://dcostseafood.id/wp-content/uploads/2021/12/ES-JERUK-murni.jpg" alt="">
+            <h3>Es Jeruk</h3>
+            <p>Jeruk asli</p>
+            <span class="price">Rp 8.000</span>
+            <button class="add-btn" onclick="addToCart('Es Jeruk', 8000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://img-global.cpcdn.com/recipes/ddd40eefbf51a6a9/680x781cq80/es-milo-dino-xxi-foto-resep-utama.jpg" alt="">
+            <h3>Milo Dingin</h3>
+            <p>Favorit semua usia</p>
+            <span class="price">Rp 10.000</span>
+            <button class="add-btn" onclick="addToCart('Milo Dingin', 10000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTehn_AfH19OUKMRKFar6L72mwEC5G2nU6AZQ&s" alt="">
+            <h3>Kopi Susu Gula Aren</h3>
+            <p>Manis dan wangi</p>
+            <span class="price">Rp 12.000</span>
+            <button class="add-btn" onclick="addToCart('Kopi Gula Aren', 12000)">Tambah</button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CART BUTTON -->
+<button class="cart-btn" onclick="toggleCart()">🛒 Keranjang</button>
+
+<!-- CART PANEL -->
+<div class="cart-panel" id="cartPanel">
+    <h2>Keranjang</h2>
+    <div id="cartItems"></div>
+
+    <h3>Total: Rp <span id="totalPrice">0</span></h3>
+
+    <a id="waLink" class="wa-btn" target="_blank">Checkout WhatsApp</a>
+    <button class="close-btn" onclick="toggleCart()">Tutup</button>
+</div>
+
+<script>
+let cart = [];
+
+function addToCart(name, price) {
+    cart.push({ name, price });
+    updateCart();
+}
+
+function updateCart() {
+    let cartHTML = "";
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        total += item.price;
+        cartHTML += `
+            <div class="cart-item">
+                <span>${item.name}</span>
+                <span>Rp ${item.price}</span>
+            </div>
+        `;
+    });
+
+    document.getElementById("cartItems").innerHTML = cartHTML;
+    document.getElementById("totalPrice").innerText = total;
+
+    let waText = "Halo, saya ingin pesan:%0A";
+    cart.forEach(item => {
+        waText += "- " + item.name + " (Rp " + item.price + ")%0A";
+    });
+    waText += "%0ATotal: Rp " + total;
+
+    document.getElementById("waLink").href =
+document.getElementById("waLink").href =
+        "https://wa.me/6285150625530?text="}
+
+function toggleCart() {
+    document.getElementById("cartPanel").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
